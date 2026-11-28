@@ -1526,6 +1526,8 @@ function voltarEtapaTutorial() {
 
 function mousePressed() {
 
+  userStartAudio();
+
   // Primeiro verifica se algum botão foi clicado
   for (let i = 0; i < botoes.length; i++) {
 
