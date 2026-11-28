@@ -83,9 +83,9 @@ let branco = "#FFFFFF";
 
 // Configuração inicial
 function preload() {
-  somClique = loadSound("clique.wav");
-  somGameOver = loadSound("gameover.wav");
-  somRespostaCerta = loadSound("respostacerta.wav");
+  somClique = loadSound("clique.mp3");
+  somGameOver = loadSound("gameover.mp3");
+  somRespostaCerta = loadSound("respostacerta.mp3");
   somRespostaErrada = loadSound("respostaerrada.mp3");
 }
 
