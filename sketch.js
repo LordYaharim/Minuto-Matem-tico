@@ -82,16 +82,17 @@ let bege = "#F2E8D5";
 let branco = "#FFFFFF";
 
 // Configuração inicial
-async function setup() {
+function preload() {
+  somClique = loadSound("clique.wav");
+  somGameOver = loadSound("gameover.wav");
+  somRespostaCerta = loadSound("respostacerta.wav");
+  somRespostaErrada = loadSound("respostaerrada.mp3");
+}
 
+function setup() {
   createCanvas(windowWidth, windowHeight);
   textFont("Trebuchet MS");
-
-  // Carrega os efeitos sonoros
-  somClique = await loadSound("clique.mp3");
-  somGameOver = await loadSound("gameover.mp3");
-  somRespostaCerta = await loadSound("respostacerta.mp3");
-  somRespostaErrada = await loadSound("respostaerrada.mp3");
+}
 
   console.log("Todos os efeitos sonoros foram carregados!");
 
