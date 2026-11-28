@@ -87,10 +87,10 @@ async function setup() {
   textFont("Trebuchet MS");
 
   // Carrega os efeitos sonoros
-  somClique = await loadSound("sounds/clique.wav");
-  somGameOver = await loadSound("sounds/game over.wav");
-  somRespostaCerta = await loadSound("sounds/resposta certa.wav");
-  somRespostaErrada = await loadSound("sounds/resposta errada.mp3");
+  somClique = await loadSound("clique.wav");
+  somGameOver = await loadSound("gameover.wav");
+  somRespostaCerta = await loadSound("respostacerta.wav");
+  somRespostaErrada = await loadSound("respostaerrada.mp3");
 
   console.log("Todos os efeitos sonoros foram carregados!");
 }
