@@ -90,8 +90,8 @@ async function setup() {
   // Carrega os efeitos sonoros
   somClique = await loadSound("clique.wav");
   somGameOver = await loadSound("gameover.wav");
-  somRespostaCerta = await loadSound("resposta certa.wav");
-  somRespostaErrada = await loadSound("resposta errada.mp3");
+  somRespostaCerta = await loadSound("respostacerta.wav");
+  somRespostaErrada = await loadSound("respostaerrada.mp3");
 
   console.log("Todos os efeitos sonoros foram carregados!");
 
